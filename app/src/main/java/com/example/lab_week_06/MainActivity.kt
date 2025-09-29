@@ -56,9 +56,58 @@ class MainActivity : AppCompatActivity() {
                 CatModel(
                     Gender.Unknown,
                     CatBreed.AmericanCurl,
-                    "Curious George",
+                    "George",
                     "Award winning investigator",
                     "https://cdn2.thecatapi.com/images/bar.jpg"
+                ),
+                CatModel(
+                    Gender.Male,
+                    CatBreed.ExoticShorthair,
+                    "Leo",
+                    "Loves to nap in sunbeams.",
+                    "https://cdn2.thecatapi.com/images/163.jpg"
+                ),
+                CatModel(
+                    Gender.Female,
+                    CatBreed.BalineseJavanese,
+                    "Luna",
+                    "Very playful and energetic.",
+                    "https://cdn2.thecatapi.com/images/e9g.jpg"
+                ),
+                CatModel(
+                    Gender.Male,
+                    CatBreed.AmericanCurl,
+                    "Milo",
+                    "A gentle giant who loves cuddles.",
+                    "https://cdn2.thecatapi.com/images/a2b.jpg"
+                ),
+                CatModel(
+                    Gender.Female,
+                    CatBreed.ExoticShorthair,
+                    "Bella",
+                    "Queen of the house.",
+                    "https://cdn2.thecatapi.com/images/c8a.jpg"
+                ),
+                CatModel(
+                    Gender.Male,
+                    CatBreed.BalineseJavanese,
+                    "Oliver",
+                    "Master of stealth and snacks.",
+                    "https://cdn2.thecatapi.com/images/9r4.jpg"
+                ),
+                CatModel(
+                    Gender.Female,
+                    CatBreed.AmericanCurl,
+                    "Zoe",
+                    "Loves chasing laser pointers.",
+                    "https://cdn2.thecatapi.com/images/9bp.jpg"
+                ),
+                CatModel(
+                    Gender.Unknown,
+                    CatBreed.ExoticShorthair,
+                    "Smokey",
+                    "Mysterious and independent.",
+                    "https://cdn2.thecatapi.com/images/d13.jpg"
                 )
             )
         )
